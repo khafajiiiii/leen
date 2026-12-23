@@ -1,84 +1,66 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#061b20"><title>Leen & Ali</title><style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#06191e;color:#fff;font-family:Georgia,'Times New Roman',serif}.scene{position:relative;width:100%;height:100%;isolation:isolate;background:radial-gradient(ellipse at 50% 23%,#164b50 0,#0b3038 27%,#071e27 57%,#041319 100%);overflow:hidden}.aurora{position:absolute;inset:-20% -30% 38%;background:linear-gradient(115deg,transparent 12%,rgba(48,174,151,.04) 28%,rgba(78,213,178,.18) 38%,rgba(40,131,147,.13) 49%,transparent 64%),linear-gradient(70deg,transparent 30%,rgba(95,192,155,.13) 48%,transparent 70%);filter:blur(28px);transform:rotate(-8deg);animation:aurora 12s ease-in-out infinite alternate}.aurora:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 25%,rgba(113,220,187,.13) 42%,transparent 57%);filter:blur(38px)}@keyframes aurora{to{transform:translateX(7%) rotate(5deg);opacity:.65}}.stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 12% 12%,#fff 99%,transparent),radial-gradient(1px 1px at 28% 24%,#bce9dc 99%,transparent),radial-gradient(1px 1px at 73% 15%,#fff 99%,transparent),radial-gradient(1px 1px at 88% 32%,#d9fff2 99%,transparent),radial-gradient(1px 1px at 62% 8%,#fff 99%,transparent),radial-gradient(1px 1px at 42% 18%,#fff 99%,transparent);background-size:260px 190px;opacity:.6}.ridge{position:absolute;bottom:25%;left:-10%;width:120%;height:27%;background:linear-gradient(165deg,#102c31,#07191e 65%);clip-path:polygon(0 80%,12% 42%,23% 66%,39% 17%,53% 61%,68% 29%,82% 67%,93% 39%,100% 68%,100% 100%,0 100%);opacity:.85}.ridge.back{bottom:28%;height:23%;opacity:.55;filter:brightness(1.4);transform:scaleX(-1)}.forest{position:absolute;bottom:22%;height:26%;width:100%;background:linear-gradient(0deg,#061317,transparent);opacity:.9}.pine{position:absolute;bottom:20%;width:0;height:0;border-left:var(--w) solid transparent;border-right:var(--w) solid transparent;border-bottom:var(--h) solid #061719;filter:drop-shadow(0 0 8px #0a3432)}.snow{position:absolute;bottom:-10%;left:-10%;width:120%;height:38%;background:linear-gradient(180deg,#d6e6df 0%,#9bb6b0 12%,#526f70 42%,#233e43 100%);clip-path:polygon(0 16%,13% 5%,28% 13%,43% 3%,58% 12%,76% 2%,100% 14%,100% 100%,0 100%);box-shadow:0 -15px 60px #b9e2d9}.snow:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 10%,rgba(255,255,255,.38),transparent 55%)}.tree-wrap{position:absolute;left:50%;bottom:16%;width:min(76vw,440px);height:min(68vh,650px);transform:translateX(-50%);display:flex;align-items:flex-end;justify-content:center;transition:width 1.5s cubic-bezier(.2,.8,.2,1),height 1.5s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 0 28px rgba(255,193,105,.2))}.tree-wrap canvas{width:100%;height:100%;overflow:visible}.top{position:absolute;top:5.5%;left:0;width:100%;text-align:center;z-index:4;pointer-events:none}.days{font-size:clamp(58px,16vw,112px);line-height:.9;letter-spacing:-4px;color:#fff6dc;text-shadow:0 2px 24px #e8c78b;transition:font-size .5s}.days-label{font:13px Arial,sans-serif;letter-spacing:1px;margin-top:8px;color:#e5eee8}.names{position:absolute;z-index:5;top:38%;width:100%;padding:0 9%;display:flex;justify-content:space-between;align-items:end;text-shadow:0 2px 14px #000}.name small{display:block;font:10px Arial,sans-serif;color:#d5e0dc;margin-bottom:5px}.name em{font-size:clamp(22px,6vw,34px);font-style:italic;color:#fff4dc}.amp{font-size:28px;color:#edc98b}.since{position:absolute;z-index:5;top:47%;width:100%;text-align:center;font:12px Arial,sans-serif;color:#e3ece8}.lights-count{position:absolute;z-index:5;bottom:12.5%;width:100%;text-align:center;font:13px Arial,sans-serif;text-shadow:0 2px 8px #000}.grow:focus-visible,.close:focus-visible{outline:3px solid #fff;outline-offset:4px}.grow{position:absolute;z-index:7;bottom:6%;left:5%;width:90%;height:52px;border:0;border-radius:30px;background:linear-gradient(180deg,#ffe0a1,#e9ae60);color:#392719;font-weight:700;font-size:14px;box-shadow:0 5px 25px #f0bd7045,inset 0 1px 0 #fff8;cursor:pointer}.gift{position:absolute;z-index:6;bottom:15%;width:44px;height:44px;opacity:0;transform:translateY(15px);transition:1s}.gift.show{opacity:1;transform:none}.gift:before{content:"";position:absolute;inset:12px 0 0;background:#8d2028;box-shadow:inset 0 0 0 2px #dcae65}.gift:after{content:"";position:absolute;left:18px;top:5px;width:8px;height:39px;background:#d8b56f;box-shadow:0 0 0 1px #8b632e}.gift.one{left:24%}.gift.two{right:23%;transform:translateY(15px) rotate(4deg)}.gift.two.show{transform:none}.letter{position:absolute;z-index:9;inset:0;background:#031216dc;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .8s;padding:25px}.letter.show{opacity:1;pointer-events:auto}.paper{max-width:340px;width:100%;min-height:210px;padding:30px 26px;background:#f3e5c8;color:#27302b;box-shadow:0 20px 80px #0009;font-size:20px;font-style:italic;line-height:1.5}.paper small{display:block;text-align:right;margin-top:20px;font-size:16px}.close{display:block;margin:18px auto 0;border:0;background:transparent;color:#fff;font:13px Arial;cursor:pointer}.snowfall{position:absolute;inset:0;z-index:3;pointer-events:none;background-image:radial-gradient(2px 2px at 10% 20%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 80% 30%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 42% 70%,#fff 50%,transparent 60%);background-size:170px 220px;animation:snow 12s linear infinite;opacity:.55}@keyframes snow{to{background-position:0 220px,0 440px,0 330px}}@media(min-width:700px){.tree-wrap{height:72vh;width:430px}.names{top:34%}.since{top:43%}.grow{width:360px;left:calc(50% - 180px)}.lights-count{bottom:13%}}
-</style></head><body><main class="scene"><div class="aurora"></div><div class="stars"></div><div class="ridge back"></div><div class="ridge"></div><div class="forest" id="forest"></div><div class="snow"></div><div class="snowfall"></div><header class="top"><div class="days" id="days">0</div><div class="days-label">days of us</div></header><section class="names"><div class="name"><em>Ali</em></div><div class="amp">&amp;</div><div class="name" style="text-align:right"><em>Leen</em></div></section><div class="since">Together since &nbsp; 16/07/2025</div><div class="tree-wrap" id="treeWrap"><canvas id="tree" aria-label="A glowing Christmas tree that grows when you press the button"></canvas></div><div class="gift one" id="gift1"></div><div class="gift two" id="gift2"></div><div class="lights-count" id="count">That's 0 lights</div><button class="grow" id="grow">Grow our tree ✨</button><section class="letter" id="letter"><div><div class="paper"><div>Leen, every little light here holds a memory, a laugh, and another reason I’m grateful we became friends. Here’s to all the days still waiting for us.</div><small>— Ali</small></div><button class="close" id="close">close</button></div></section><div style="position:absolute;z-index:4;bottom:22%;left:14%;font-size:24px;filter:drop-shadow(0 0 8px #8bd5a0)">🐢</div><div style="position:absolute;z-index:4;bottom:21%;right:13%;font-size:23px">🐈</div></main><script>
-const canvas=document.getElementById('tree'),ctx=canvas.getContext('2d');let level=0,lights=0;const W=700,H=900;canvas.width=W;canvas.height=H;
-function draw(){
-  const rand=(()=>{let s=918273;return ()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}})();
-  ctx.clearRect(0,0,W,H);ctx.save();ctx.translate(W/2,H-30);
-  const scale=1+Math.min(level,8)*.018;ctx.scale(scale,scale);
-  // Classic full-bodied fir: a tapered silhouette with overlapping, downward-swept boughs.
-  const top=-675, base=0;
-  const trunk=ctx.createLinearGradient(-17,0,17,0);
-  trunk.addColorStop(0,'#24170f');trunk.addColorStop(.45,'#80553a');trunk.addColorStop(1,'#21160f');
-  ctx.fillStyle=trunk;ctx.beginPath();ctx.moveTo(-15,0);ctx.lineTo(-8,-665);ctx.lineTo(8,-665);ctx.lineTo(15,0);ctx.closePath();ctx.fill();
-  // Deep foliage behind the branches, kept inside a natural triangular outline.
-  const foliage=ctx.createLinearGradient(0,top,0,base);
-  foliage.addColorStop(0,'#2b8a49');foliage.addColorStop(.42,'#126536');foliage.addColorStop(1,'#0b4a2b');
-  ctx.fillStyle=foliage;ctx.beginPath();ctx.moveTo(0,top);ctx.bezierCurveTo(-90,-550,-265,-210,-300,0);ctx.lineTo(300,0);ctx.bezierCurveTo(265,-210,90,-550,0,top);ctx.closePath();ctx.fill();
-  // Layered branch tiers. Each tier is a shallow fan with a soft, drooping tip.
-  for(let tier=0;tier<18;tier++){
-    const q=tier/17, y=-625+tier*34, half=22+q*270;
-    for(const side of [-1,1]){
-      const reach=half*(.94+rand()*.07);
-      ctx.lineCap='round';
-      ctx.strokeStyle='#07351f';ctx.lineWidth=17-q*5;
-      ctx.beginPath();ctx.moveTo(0,y);ctx.bezierCurveTo(side*reach*.24,y-15,side*reach*.68,y-3,side*reach,y+29+q*10);ctx.stroke();
-      ctx.strokeStyle='#0b4a2b';ctx.lineWidth=13-q*4;
-      ctx.beginPath();ctx.moveTo(0,y-3);ctx.bezierCurveTo(side*reach*.3,y-24,side*reach*.68,y-4,side*reach*.96,y+22+q*9);ctx.stroke();
-      ctx.strokeStyle='#126536';ctx.lineWidth=5.5-q*1.8;
-      ctx.beginPath();ctx.moveTo(side*reach*.12,y-7);ctx.quadraticCurveTo(side*reach*.65,y-7,side*reach*.96,y+17);ctx.stroke();
-      // Needle sprays fan out from the bough, not long disconnected strokes.
-      for(let j=0;j<44;j++){
-        const t=.12+rand()*.85, x=side*reach*t, yy=y-10+t*34+(rand()-.5)*9;
-        const len=7+rand()*12;
-        ctx.strokeStyle=rand()>.48?'#1b7a3f':'#2b8a49';ctx.lineWidth=1.6+rand()*.7;
-        ctx.beginPath();ctx.moveTo(x,yy);ctx.lineTo(x+side*len,yy+len*.72);ctx.stroke();
-      }
-      // Short upward sprays fill the top edge of each branch.
-      for(let j=0;j<15;j++){
-        const t=.18+rand()*.78,x=side*reach*t,yy=y-8+t*28;
-        ctx.strokeStyle='#1b7a3f';ctx.lineWidth=2;
-        ctx.beginPath();ctx.moveTo(x,yy);ctx.lineTo(x+side*(5+rand()*9),yy-8-rand()*8);ctx.stroke();
-      }
-    }
-  }
-  // Fine warm-white fairy lights in a gentle spiral around the tree.
-  const bulbs=135+level*35;
-  for(let i=0;i<bulbs;i++){
-    const t=i/bulbs, y=-610+t*580, radius=18+t*265, angle=i*.48;
-    const x=Math.cos(angle)*radius, yy=y+Math.sin(angle)*4;
-    ctx.save();ctx.shadowColor='#ffe1a1';ctx.shadowBlur=8;ctx.fillStyle=i%11===0?'#fff8d9':'#ffdb91';
-    ctx.beginPath();ctx.arc(x,yy,2.1+(i%3)*.35,0,Math.PI*2);ctx.fill();ctx.restore();
-  }
-  // Round glass baubles with highlights, distributed across the visible front.
-  const ornaments=24+level*4;
-  const colors=['#b72e36','#d8ad55','#e9e0c9','#315d9a'];
-  for(let i=0;i<ornaments;i++){
-    const t=.12+rand()*.82, y=-610+t*560, maxW=20+t*260;
-    const x=(rand()*2-1)*maxW*.82;
-    if(Math.abs(x)>maxW) continue;
-    const r=4+rand()*2.4;
-    ctx.save();ctx.shadowColor=colors[i%colors.length];ctx.shadowBlur=7;
-    const g=ctx.createRadialGradient(x-r*.35,y-r*.4,1,x,y,r*1.5);
-    g.addColorStop(0,'#fff');g.addColorStop(.22,colors[i%colors.length]);g.addColorStop(1,'#44251d');
-    ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();
-    ctx.fillStyle='#e9d5a3';ctx.fillRect(x-1.5,y-r-2,3,3);ctx.restore();
-  }
-  // Fine gold garland loops, subtle enough to leave the green branches visible.
-  ctx.save();ctx.strokeStyle='rgba(231,190,111,.82)';ctx.lineWidth=2.2;ctx.shadowColor='#f6d58e';ctx.shadowBlur=4;
-  for(let row=0;row<8;row++){
-    const y=-555+row*69, w=45+row*29;
-    ctx.beginPath();ctx.moveTo(-w,y);ctx.quadraticCurveTo(0,y+31,w,y);ctx.stroke();
-  }
-  ctx.restore();
-  // Golden star topper.
-  ctx.save();ctx.translate(0,-682);ctx.shadowColor='#ffe6a3';ctx.shadowBlur=22;ctx.fillStyle='#ffedb5';
-  ctx.beginPath();for(let k=0;k<10;k++){const ang=-Math.PI/2+k*Math.PI/5,r=k%2?8:22;ctx.lineTo(Math.cos(ang)*r,Math.sin(ang)*r)}ctx.closePath();ctx.fill();ctx.restore();
-  ctx.restore();
-}
-draw();function dayCount(){let start=new Date('2025-07-16T00:00:00');let now=new Date();document.getElementById('days').textContent=Math.max(0,Math.floor((now-start)/86400000)).toLocaleString('en-AU')};dayCount();
-document.getElementById('grow').addEventListener('click',()=>{level=Math.min(level+1,9);lights+=level===1?120:130;draw();document.getElementById('count').textContent=`That's ${lights.toLocaleString('en-AU')} lights`;let s=.24+Math.min(level,9)*.085;document.getElementById('treeWrap').style.width=`${Math.min(76,36+level*4.5)}vw`;document.getElementById('treeWrap').style.height=`${Math.min(76,27+level*5)}vh`;if(level>=7){document.getElementById('gift1').classList.add('show');document.getElementById('gift2').classList.add('show')}if(level>=9){document.getElementById('letter').classList.add('show')}});document.getElementById('close').onclick=()=>document.getElementById('letter').classList.remove('show');
-// distant fir silhouettes
-const f=document.getElementById('forest');for(let i=0;i<38;i++){let p=document.createElement('i');p.className='pine';p.style.left=(i*2.8-2)+'%';p.style.setProperty('--w',(10+Math.random()*20)+'px');p.style.setProperty('--h',(65+Math.random()*120)+'px');p.style.opacity=.35+Math.random()*.5;f.appendChild(p)}
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06151a"><title>Ali &amp; Leen</title>
+<style>
+:root{--accent:#d7e9d7;--gold:#f5d69a}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#06151a;color:#fff;font-family:Georgia,'Times New Roman',serif}
+body{min-height:100svh;overflow-x:hidden}
+.scene{position:relative;min-height:100svh;isolation:isolate;overflow:hidden;background:#071a20}
+.scene::before{content:"";position:absolute;inset:0;background:url('winter-tree.png') center 48%/cover no-repeat;z-index:-3;transform:scale(1.015);transition:filter 1.2s,transform 1.2s}
+.scene::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(2,13,19,.48) 0%,rgba(3,17,23,.12) 36%,rgba(3,16,20,.18) 63%,rgba(2,12,16,.72) 100%),radial-gradient(ellipse at 50% 44%,transparent 25%,rgba(0,8,13,.25) 100%)}
+.scene.grown::before{filter:brightness(1.22) saturate(1.12);transform:scale(1.045)}
+.glass{position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.035) 48%,transparent 75%);z-index:1}
+.snowfall{position:absolute;inset:-20% 0 0;z-index:2;pointer-events:none;opacity:.55;background-image:radial-gradient(2px 2px at 10% 20%,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 70% 10%,#fff 99%,transparent),radial-gradient(2px 2px at 35% 55%,#fff 99%,transparent),radial-gradient(1px 1px at 85% 72%,#fff 99%,transparent);background-size:190px 220px;animation:snow 16s linear infinite}
+@keyframes snow{to{transform:translateY(180px)}}
+.content{position:relative;z-index:4;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:clamp(24px,5vh,54px) 22px 26px;text-align:center}
+.eyebrow{font:10px/1.4 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#e1e8e2;text-shadow:0 2px 14px #000;margin-top:4px}
+.counter{font-size:clamp(72px,17vw,126px);line-height:.88;letter-spacing:-.055em;color:#fff8e9;text-shadow:0 3px 32px rgba(246,211,151,.55);margin-top:12px;font-weight:400;font-variant-numeric:lining-nums}
+.days-label{font:12px Arial,sans-serif;letter-spacing:.23em;text-transform:lowercase;color:#f1eee7;margin-top:9px;text-shadow:0 2px 12px #000}
+.names{display:flex;align-items:center;justify-content:center;gap:clamp(14px,5vw,42px);margin-top:clamp(24px,5vh,54px);text-shadow:0 2px 16px #000}
+.name{font-size:clamp(25px,6vw,42px);font-style:italic;color:#fff8e9}
+.amp{font-size:clamp(24px,5vw,34px);font-style:italic;color:var(--gold)}
+.since{font:12px Arial,sans-serif;letter-spacing:.08em;color:#f5eee4;margin-top:9px;text-shadow:0 2px 12px #000}
+.spacer{flex:1;min-height:clamp(180px,35vh,390px)}
+.light-count{font:12px Arial,sans-serif;letter-spacing:.08em;color:#fff7e9;text-shadow:0 2px 12px #000;margin-bottom:14px}
+.grow{width:min(92%,520px);min-height:54px;border:1px solid rgba(255,246,220,.65);border-radius:40px;background:linear-gradient(180deg,#ffe6b4,#e9b86f);color:#3c2a1a;font:600 14px Arial,sans-serif;letter-spacing:.02em;box-shadow:0 8px 34px rgba(244,185,105,.25),inset 0 1px 0 #fff;cursor:pointer;transition:transform .2s,filter .2s}
+.grow:active{transform:scale(.975);filter:brightness(1.08)}
+.gifts{display:flex;gap:18px;justify-content:center;margin-top:18px;min-height:0;opacity:0;transform:translateY(10px);transition:.7s}
+.gifts.show{opacity:1;transform:none}
+.present{position:relative;width:37px;height:31px;background:#8b2632;border:1px solid #d7b36e;box-shadow:0 6px 16px #0005}
+.present:before{content:"";position:absolute;left:15px;top:-5px;width:7px;height:35px;background:#d9bd7d}
+.present:after{content:"";position:absolute;left:7px;top:-12px;width:21px;height:10px;border:3px solid #d9bd7d;border-radius:50% 50% 0 50%;transform:rotate(-12deg)}
+.note{position:fixed;z-index:10;inset:0;display:grid;place-items:center;padding:24px;background:rgba(1,10,14,.78);backdrop-filter:blur(9px);opacity:0;pointer-events:none;transition:opacity .5s}
+.note.open{opacity:1;pointer-events:auto}
+.paper{width:min(100%,390px);padding:34px 28px 30px;background:linear-gradient(145deg,#fff8e9,#ead9b9);color:#3e3025;box-shadow:0 20px 80px #0008;text-align:left;transform:translateY(15px);transition:transform .5s}
+.note.open .paper{transform:none}
+.paper h2{font-size:27px;font-weight:400;font-style:italic;margin:0 0 18px}
+.paper p{font-size:16px;line-height:1.65;margin:0}
+.close{display:block;margin:22px 0 0 auto;border:0;background:transparent;color:#604b37;font:12px Arial,sans-serif;cursor:pointer}
+@media(min-width:700px){.scene::before{background-position:center 52%}.content{padding-top:38px}.spacer{min-height:250px}}
+</style></head>
+<body>
+<main class="scene" id="scene">
+<div class="glass"></div><div class="snowfall"></div>
+<section class="content">
+<div class="eyebrow">a little winter keepsake</div>
+<div class="counter" id="days">—</div><div class="days-label">days of us</div>
+<div class="names"><span class="name">Ali</span><span class="amp">&amp;</span><span class="name">Leen</span></div>
+<div class="since">Together since &nbsp; 16/07/2025</div>
+<div class="spacer"></div>
+<div class="light-count" id="lightCount">That's 1,042 lights</div>
+<button class="grow" id="grow">Grow our tree&nbsp; ✦</button>
+<div class="gifts" id="gifts"><span class="present"></span><span class="present"></span><span class="present"></span></div>
+</section>
+<div class="note" id="note"><article class="paper"><h2>For Leen,</h2><p>Some people make ordinary days feel like the brightest part of the year. This little winter world is a reminder of the memories, laughter, and moments worth keeping.</p><button class="close" id="close">CLOSE</button></article></div>
+</main>
+<script>
+const start=new Date('2025-07-16T00:00:00');const today=new Date();today.setHours(0,0,0,0);
+const days=Math.max(0,Math.floor((today-start)/86400000));document.getElementById('days').textContent=days.toLocaleString('en-AU');
+let level=0,lights=1042;const scene=document.getElementById('scene');
+document.getElementById('grow').addEventListener('click',()=>{level++;lights+=Math.round(38+Math.random()*26);document.getElementById('lightCount').textContent=`That's ${lights.toLocaleString('en-AU')} lights`;scene.classList.add('grown');document.getElementById('gifts').classList.toggle('show',level>=4);if(level>=7)document.getElementById('note').classList.add('open')});
+document.getElementById('close').addEventListener('click',()=>document.getElementById('note').classList.remove('open'));
+document.getElementById('note').addEventListener('click',e=>{if(e.target.id==='note')e.currentTarget.classList.remove('open')});
 </script></body></html>
